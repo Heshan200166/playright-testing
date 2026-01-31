@@ -1,0 +1,177 @@
+[
+  {
+    "id": "Pos_Fun_0001",
+    "input": "oya kohendha yanne?",
+    "expected": "ඔය කොහෙන්ද යන්නෙ?"
+  },
+  {
+    "id": "Pos_Fun_0002",
+    "input": "mata udhavvak dhenna",
+    "expected": "මට උදව්වක් දෙන්න"
+  },
+  {
+    "id": "Pos_Fun_0003",
+    "input": "mama passe ennam.",
+    "expected": "මම පස්සෙ එන්නම්."
+  },
+  {
+    "id": "Pos_Fun_0004",
+    "input": "mata kaeema oni.",
+    "expected": "මට කෑම ඔනි."
+  },
+  {
+    "id": "Pos_Fun_0005",
+    "input": "api gedhara yamu",
+    "expected": "අපි ගෙදර යමු"
+  },
+  {
+    "id": "Pos_Fun_0006",
+    "input": "mama udhe naegitala thee biila passe vaeda karanna yanava",
+    "expected": "මම උදෙ නැගිටල තේ බීල පස්සෙ වැඩ කරන්න යනව\n\n"
+  },
+  {
+    "id": "Pos_Fun_0007",
+    "input": "api heta udhe navayata iskoole issaraha hamuvemu",
+    "expected": "අපි හෙට උදෙ නවයට ඉස්කෝලෙ ඉස්සරහ හමුවෙමු"
+  },
+  {
+    "id": "Pos_Fun_0008",
+    "input": "mama report eka iwara karala email eken yavannam",
+    "expected": "මම report එක ඉwඅර කරල email එකෙන් යවන්නම්"
+  },
+  {
+    "id": "Pos_Fun_0009",
+    "input": "adha mama enne naehae,mokadha mama adha leda vela innee",
+    "expected": "අද මම එන්නෙ නැහැ,මොකද මම අද ලෙඩ වෙල ඉන්නේ"
+  },
+  {
+    "id": "Pos_Fun_0010",
+    "input": "oya bus eken enavadha train eken enavadha?",
+    "expected": "ඔය bus එකෙන් එනවද train එකෙන් එනවද?"
+  },
+  {
+    "id": "Pos_Fun_0011",
+    "input": "mama adha udhe naegitala kaeema kaala passe mama yaluvek ekka town ekata giya.ehem gihin apita oni badu tika gaththaain passe api kadekin kaeema kaala passe aaye gedhara aava.",
+    "expected": "මම අද උදෙ නැගිටල කෑම කාල පස්සෙ මම යලුවෙක් එක්ක town එකට ගිය.එහෙම් ගිහින් අපිට ඔනි බඩු ටික ගත්තාඉන් පස්සෙ අපි කඩෙකින් කෑම කාල පස්සෙ ආයෙ ගෙදර ආව."
+  },
+  {
+    "id": "Pos_Fun_0012",
+    "input": "mama ennam haridha?",
+    "expected": "මම එන්නම් හරිද?"
+  },
+  {
+    "id": "Pos_Fun_0013",
+    "input": "eyala iiye pansal giya",
+    "expected": "එයල ඊයෙ පන්සල් ගිය"
+  },
+  {
+    "id": "Pos_Fun_0014",
+    "input": "api vaeda patan gamu",
+    "expected": "අපි වැඩ පටන් ගමු"
+  },
+  {
+    "id": "Pos_Fun_0015",
+    "input": "eyala heta aaye kadeta yaavi.",
+    "expected": "එයල හෙට ආයෙ කඩෙට යාවි."
+  },
+  {
+    "id": "Pos_Fun_0016",
+    "input": "oya adha kaavadha thooragaththe.mama hithapu kenaamadha?",
+    "expected": "ඔය අද කාවද තෝරගත්තෙ.මම හිතපු කෙනාමද?\n\n"
+  },
+  {
+    "id": "Pos_Fun_0017",
+    "input": "api adha havasata cinema ekata gihilla passe kaema kamu",
+    "expected": "අපි අද හවසට cinema එකට ගිහිල්ල පස්සෙ කැම කමු"
+  },
+  {
+    "id": "Pos_Fun_0018",
+    "input": "mata eka karanna puluvan.",
+    "expected": "මට එක කරන්න පුලුවන්."
+  },
+  {
+    "id": "Pos_Fun_0019",
+    "input": "mata podi udhavvak oni mokadha mama meeka hariyata dhanne nehe",
+    "expected": "මට පොඩි උදව්වක් ඔනි මොකද මම මේක හරියට දන්නෙ නෙහෙ"
+  },
+  {
+    "id": "Pos_Fun_0020",
+    "input": "mama train eken yanna inne",
+    "expected": "මම train එකෙන් යන්න ඉන්නේ"
+  },
+  {
+    "id": "Pos_Fun_0021",
+    "input": "ela machan eka supiri",
+    "expected": "එල මචන් එක සුපිරි"
+  },
+  {
+    "id": "Pos_Fun_0022",
+    "input": "eka mama hithapu vidhiyatama pata pata gaala pichchunaa",
+    "expected": "එක මම හිතපු විදියටම පට පට ගාල පිච්චුනා"
+  },
+  {
+    "id": "Pos_Fun_0023",
+    "input": "mama udhe 5ta naegitte",
+    "expected": "මම උදෙ 5ට නැගිට්ටෙ"
+  },
+  {
+    "id": "Pos_Fun_0024",
+    "input": "mama gedhara yanavaa.\nApi okkoma kathaa karagaththu vidhiyatama udhenma pitath vela  nuvara giya .yana gaman kaema kala pinthurath gaththa .hithuva vagema ee paeththa harima lassanai.kiyala vaedak naee.ayeth e vage gamanak yanna api kathaa unaa",
+    "expected": "මම ගෙදර යනවා.\nඅපි ඔක්කොම කතා කරගත්තු විදියටම උදෙන්ම පිටත් වෙල  නුවර ගිය .යන ගමන් කැම කල පින්තුරත් ගත්ත .හිතුව වගෙම ඒ පැත්ත හරිම ලස්සනෛ.කියල වැඩක් නෑ.අයෙත් එ වගෙ ගමනක් යන්න අපි කතා උනා"
+  },
+  {
+    "id": "Neg_Fun_0001",
+    "input": 1.69795662316986e+18,
+    "expected": 1.69795662316986e+18
+  },
+  {
+    "id": "Neg_Fun_0002",
+    "input": "84649@78**",
+    "expected": "84649@78**"
+  },
+  {
+    "id": "Neg_Fun_0003",
+    "input": "mata eka eyage @achchita dunna",
+    "expected": "මට එක එයගෙ @අච්චිට ඩුන්න\n\n"
+  },
+  {
+    "id": "Neg_Fun_0004",
+    "input": "eka thamai😊",
+    "expected": "එක තමෛ😊"
+  },
+  {
+    "id": "Neg_Fun_0005",
+    "input": "<b>gedhara</b>",
+    "expected": "<b>ගෙදර</b>"
+  },
+  {
+    "id": "Neg_Fun_0006",
+    "input": "oyaage Number eka 0771233568 neda? mata @gmail eken msg dhenna.",
+    "expected": "ඔයාගෙ Number එක 0771233568 නෙඩ? මට @gmail එකෙන් ම්ස්ග් දෙන්න."
+  },
+  {
+    "id": "Neg_Fun_0007",
+    "input": "nivaadu nivaadu nivaadu dhavasak heta thiyenne.",
+    "expected": "නිවාඩු නිවාඩු නිවාඩු දවසක් හෙට තියෙන්නෙ."
+  },
+  {
+    "id": "Neg_Fun_0008",
+    "input": "mama 1ta yanavaa",
+    "expected": "මම 1ට යනවා"
+  },
+  {
+    "id": "Neg_Fun_0009",
+    "input": "mama gedhra yanavaa namuth oyaa enna naha kiyala kiwwoth api monavadha karannee kiyala hariyata theerum ganna baha ehema vitharai naththam ehema kiyana ekath naha mama mehema kiwwa namuth ehema kiyala balaporoththu venna baha.",
+    "expected": "මම ගෙද්‍ර යනවා නමුත් ඔයා එන්න naha කියල කිwwඔත් අපි මොනවද කරන්නේ කියල හරියට තේරුම් ගන්න බහ එහෙම විතරෛ නත්තම් එහෙම කියන එකත් naha මම මෙහෙම කිwwඅ නමුත් එහෙම කියල බලපොරොත්තු වෙන්න බහ."
+  },
+  {
+    "id": "Neg_Fun_0010",
+    "input": "ada lectures yanavadha oyaa.",
+    "expected": "අඩ lectures යනවද ඔයා."
+  },
+  {
+    "id": "Pos_UI_0001",
+    "input": "mama gedhara yanavaa. Oyaata puLuvandha enna maath ekka yanna. api maathara bus ekee yamu.",
+    "expected": "මම ගෙදර යනවා. ඔයාට පුළුවන්ද එන්න මාත් එක්ක යන්න. අපි මාතර bus එකේ යමු.\n\n"
+  }
+]
